@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "The Exiled Heavy Knight Knows How to Game the System",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia",
+        "Ação",
+        "Aventura"
+      ],
+      "capa": "img/cavaleiropesado.jpg",
+      "opiniao": "Ele entrou dentro do jogo e pegou a classe mais roubada. Só que, naquele mundo, ela era a pior de todas... e o pai dele não gostou nem um pouco.",
+      "video": "https://www.youtube.com/shorts/SAg7eNLawOk",
+      "data": "2026-12-26"
+    },
+    {
       "titulo": "Tower of God",
       "categoria": "Fantasia",
       "generos": [
