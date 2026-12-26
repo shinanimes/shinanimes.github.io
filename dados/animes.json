@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Tower of God",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia",
+        "Ação",
+        "Aventura"
+      ],
+      "capa": "img/towerofgod.jpg",
+      "opiniao": "Uma onda empurrou todo mundo pra trás, menos ele. E ainda pediu desculpa, como se fosse a primeira vez jogando.",
+      "video": "https://www.youtube.com/shorts/FupxTY_US50",
+      "data": "2026-12-25"
+    },
+    {
       "titulo": "Yamada-kun and the 7 Witches",
       "categoria": "Romance",
       "generos": [
