@@ -8,6 +8,19 @@
   },
   "animes": [
     {
+      "titulo": "Shingeki no Kyojin",
+      "categoria": "Ação",
+      "generos": [
+        "Ação",
+        "Drama",
+        "Fantasia"
+      ],
+      "capa": "img/shingeki.jpg",
+      "opiniao": "Sabe quando te acordam no meio de um sonho muito longo e você já não lembra de nada? O Eren sabe.",
+      "video": "https://www.youtube.com/shorts/-nM3vhExqEE",
+      "data": "2026-12-26"
+    },
+    {
       "titulo": "The Exiled Heavy Knight Knows How to Game the System",
       "categoria": "Fantasia",
       "generos": [
