@@ -8,6 +8,75 @@
   },
   "animes": [
     {
+      "titulo": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "categoria": "Romance",
+      "generos": [
+        "Romance",
+        "Comédia",
+        "Sobrenatural",
+        "Escolar"
+      ],
+      "capa": "",
+      "opiniao": "Feliz 2027 adiantado! O Sakuta gritando \"eu te amo\" no meio do colégio é uma das cenas de romance mais marcantes que tem.",
+      "video": "https://www.youtube.com/shorts/7Lwgwf2OjWo",
+      "data": "2026-12-31"
+    },
+    {
+      "titulo": "Burn the Witch",
+      "categoria": "Fantasia",
+      "generos": [
+        "Fantasia",
+        "Ação",
+        "Sobrenatural"
+      ],
+      "capa": "",
+      "opiniao": "Titio Kubo, não te perdoo por abandonar essa obra.",
+      "video": "https://www.youtube.com/shorts/Saun5vhvKXU",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "To Your Eternity",
+      "categoria": "Drama",
+      "generos": [
+        "Drama",
+        "Aventura",
+        "Fantasia",
+        "Sobrenatural"
+      ],
+      "capa": "",
+      "opiniao": "Facilmente o anime mais triste que eu já vi.",
+      "video": "https://www.youtube.com/shorts/r3GCjGqZ0oQ",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Hunter x Hunter",
+      "categoria": "Ação",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Fantasia",
+        "Shounen"
+      ],
+      "capa": "",
+      "opiniao": "Quantas partidas até o Meruem ganhar do Magnus Carlsen? Eu chuto que em 200 jogos ele ganharia.",
+      "video": "https://www.youtube.com/shorts/ytaBW1wWISI",
+      "data": "2026-12-27"
+    },
+    {
+      "titulo": "Avatar: A Lenda de Aang",
+      "categoria": "Aventura",
+      "generos": [
+        "Aventura",
+        "Ação",
+        "Fantasia",
+        "Desenho"
+      ],
+      "capa": "",
+      "opiniao": "Não é anime, é desenho, mas tinha que estar aqui. O vídeo completo tá no canal.",
+      "video": "https://www.youtube.com/shorts/D74jJKCNliY",
+      "data": "2026-12-27"
+    },
+    {
       "titulo": "Shingeki no Kyojin",
       "categoria": "Ação",
       "generos": [
